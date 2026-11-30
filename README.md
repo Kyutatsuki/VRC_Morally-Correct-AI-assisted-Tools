@@ -3,7 +3,7 @@ Collection of VRChat Unity tools made with AI which in no cases affects artistic
 
 ## Dependencies
 
-[Modular Avatar](https://modular-avatar.nadena.dev/)
+[Non-Destructive Modular Framework](https://github.com/bdunderscore/ndmf)
 
 ## UV Mover
 
