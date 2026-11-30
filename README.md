@@ -20,7 +20,7 @@ Add Component → MCAT → MCAT UV Mover
 
 Tool that makes you able to quickly bake atlas textures on a grid.
 
-Tools → MCAT → Texture Baker
+Tools → MCAT → Atlas Baker
 
 ##  Default Avatar Height
 
