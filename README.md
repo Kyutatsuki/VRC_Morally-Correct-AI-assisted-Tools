@@ -18,7 +18,7 @@ Add Component → MCAT → MCAT UV Mover
 
 ##  Atlas Baker
 
-Small that makes you able to quickly bake atlas textures on a grid.
+Tool that makes you able to quickly bake atlas textures on a grid.
 
 Tools → MCAT → Texture Baker
 
