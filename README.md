@@ -1,5 +1,5 @@
 # Morally Correct AI-assisted Tools
-Collection of VRChat Unity tools made with AI which in no cases affects artistic direction.
+A collection of VRChat Unity tools made with AI which in no case affect artistic direction.
 
 ## Dependencies
 
