@@ -1,4 +1,4 @@
-# Morally Correct AI-assisted Tools
+# Morally Correct AI-assisted Tools (MCAT)
 A collection of VRChat Unity tools made with AI which in no case affect artistic direction.
 
 ## Dependencies
